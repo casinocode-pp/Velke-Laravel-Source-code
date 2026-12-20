@@ -1,4 +1,12 @@
+<img width="931" height="445" alt="image" src="https://github.com/user-attachments/assets/dffe81b1-a0f1-42a3-9bc1-a8ab746d73c6" />
+
+
+
+
+
 # Velke — Games & Live Casino
+
+
 
 Velke is a responsive gaming and casino-style website with a Laravel backend, MySQL storage, member accounts, and an admin workspace.
 
